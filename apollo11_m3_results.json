@@ -1,0 +1,108 @@
+[
+  {
+    "product_id": "M3G20090731T092152_V01_RDN",
+    "center_lat": 14.636,
+    "center_lon": 33.789,
+    "min_lat": -57.772,
+    "max_lat": 87.044,
+    "west_lon": 348.347,
+    "east_lon": 33.798,
+    "observation_time": "2009-07-31T09:47:26.000",
+    "utc_start": "2009-07-31T09:21:52.000",
+    "utc_stop": "2009-07-31T10:13:00.000",
+    "start_orbit": "3157",
+    "stop_orbit": "3157",
+    "label_url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_L1B.LBL",
+    "product_url": "http://ode.rsl.wustl.edu/moon/indexproductpage.aspx?product_id=M3G20090731T092152_V01_RDN&product_idGeo=12823118",
+    "external_url": "http://pds-imaging.jpl.nasa.gov/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_L1B.LBL",
+    "footprint_wkt": "GEOMETRYCOLLECTION (POLYGON ((0 86.322, 3.006 86.447, 7.385 86.6, 12.068 86.733, 17.05 86.848, 22.338 86.937, 27.992 86.999, 33.698 87.044, 25.573 72.929, 25.202 58.711, 25.343 44.402, 25.661 29.983, 26.084 15.455, 26.636 0.824, 27.391 -13.869, 28.452 -28.581, 30.29 -43.258, 33.798 -57.772, 33.066 -57.739, 32.396 -57.7, 31.754 -57.656, 31.163 -57.608, 30.607 -57.557, 30.053 -57.501, 29.538 -57.441, 29.041 -57.378, 28.564 -57.311, 28.241 -57.264, 26.595 -42.54, 25.59 -27.793, 24.825 -13.073, 24.112 1.565, 23.374 16.072, 22.464 30.418, 21.302 44.594, 19.455 58.59, 15.471 72.441, 0 79.987, 0 86.322)), POLYGON ((348.347 85.67, 351.675 85.895, 355.189 86.096, 358.93 86.277, 360 86.322, 360 79.987, 348.347 85.67)))",
+    "description": "\"M3 Level 1B data product which contains pixel located, radiometrically-calibrated data.\"",
+    "files": [
+      {
+        "filename": "L1B_NAV_DESC.ASC",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DOCUMENT/L1B_NAV_DESC.ASC",
+        "size_kb": 6.0,
+        "type": "Referenced"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_L1B.LBL",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_L1B.LBL",
+        "size_kb": 21.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_L1B_LBL.KML",
+        "url": "https://ode.rsl.wustl.edu/moon/datafile/kmlfiles/ch1-orb-l-m3-4-l1b-radiance-v1/ch1m3_0002/data/20090415_20090816/200907/l1b/m3g20090731t092152_v01_l1b_lbl.kml",
+        "size_kb": 4.0,
+        "type": "Derived"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_L1B_LBL.TAR.GZ",
+        "url": "https://ode.rsl.wustl.edu/moon/datafile/shapefiles/ch1-orb-l-m3-4-l1b-radiance-v1/ch1m3_0002/data/20090415_20090816/200907/l1b/m3g20090731t092152_v01_l1b_lbl.tar.gz",
+        "size_kb": 5.0,
+        "type": "Derived"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_L1B_LBL.ZIP",
+        "url": "https://ode.rsl.wustl.edu/moon/datafile/shapefiles/ch1-orb-l-m3-4-l1b-radiance-v1/ch1m3_0002/data/20090415_20090816/200907/l1b/m3g20090731t092152_v01_l1b_lbl.zip",
+        "size_kb": 36.0,
+        "type": "Derived"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_LOC.HDR",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_LOC.HDR",
+        "size_kb": 1.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_LOC.IMG",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_LOC.IMG",
+        "size_kb": 206001.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_OBS.HDR",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_OBS.HDR",
+        "size_kb": 1.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_OBS.IMG",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_OBS.IMG",
+        "size_kb": 343001.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_QL_B046.JPG",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/EXTRAS/BROWSE/M3G20090731T092152_V01_QL_B046.JPG",
+        "size_kb": 1001.0,
+        "type": "Browse"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_QL_B084.JPG",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/EXTRAS/BROWSE/M3G20090731T092152_V01_QL_B084.JPG",
+        "size_kb": 1101.0,
+        "type": "Browse"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_RDN.HDR",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_RDN.HDR",
+        "size_kb": 32.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_RDN.IMG",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_RDN.IMG",
+        "size_kb": 2800001.0,
+        "type": "Product"
+      },
+      {
+        "filename": "M3G20090731T092152_V01_TIM.TAB",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0002/DATA/20090415_20090816/200907/L1B/M3G20090731T092152_V01_TIM.TAB",
+        "size_kb": 1601.0,
+        "type": "Product"
+      }
+    ],
+    "mean_incidence_angle": 45.93409729003906
+  }
+]
